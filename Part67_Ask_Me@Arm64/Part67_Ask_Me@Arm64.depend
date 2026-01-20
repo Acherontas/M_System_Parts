@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1736595871 source:/home/acherontas/codeblock/Part67_Ask_Me@Arm64/main.cpp
+	<cstdlib>
+	<iostream>
+
